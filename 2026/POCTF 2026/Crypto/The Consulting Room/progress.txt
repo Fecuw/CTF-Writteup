@@ -1,0 +1,349 @@
+POCTF{72.2287.ZCA2WMH27XKXJX6E.KGP4WP3G33A7DWSDJ745TNLDNA}
+╭─ /Users/mionorn124/Downloads(pwn)
+╰─ (*'-') < python3  padding_oracle-3.py
+[    0.0s | req=    0 |   0.0 req/s] ciphertext length: 80 bytes (5 blocks incl. IV)
+[    0.0s | req=    0 |   0.0 req/s] [block 1/4] start
+[    5.1s | req=   28 |   5.5 req/s] [block 1/4] byte 15/15 done -> pad= 1 guess=0x1a partial=b'C'
+[   31.9s | req=  187 |   5.9 req/s] [block 1/4] byte 14/15 done -> pad= 2 guess=0x9e partial=b'ZC'
+[   32.7s | req=  192 |   5.9 req/s] 503 server error -> retry in 1s
+[   39.9s | req=  229 |   5.7 req/s] 503 server error -> retry in 1s
+[   47.1s | req=  266 |   5.6 req/s] 503 server error -> retry in 1s
+[   54.5s | req=  304 |   5.6 req/s] 503 server error -> retry in 1s
+[   61.7s | req=  341 |   5.5 req/s] 503 server error -> retry in 1s
+[   68.9s | req=  378 |   5.5 req/s] 503 server error -> retry in 1s
+^CTraceback (most recent call last):
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 211, in <module>
+    raw_plaintext = decrypt_ciphertext(ciphertext, is_valid_padding)
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 184, in decrypt_ciphertext
+    block_pt = decrypt_block(
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 112, in decrypt_block
+    if is_valid_padding(bytes(crafted_prev), c_target):
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 69, in is_valid_padding
+    time.sleep(backoff)
+KeyboardInterrupt
+
+╭─ /Users/mionorn124/Downloads(pwn)
+╰─ (*'-') < python3  padding_oracle-3.py
+[    0.0s | req=    0 |   0.0 req/s] ciphertext length: 80 bytes (5 blocks incl. IV)
+[    0.0s | req=    0 |   0.0 req/s] [block 1/4] resume mid-block (pad=3 から再開, 2/16 バイト済み)
+[    0.0s | req=    0 |   0.0 req/s] [block 1/4] start
+[   10.2s | req=   60 |   5.9 req/s] 503 server error -> retry in 1s
+[   16.6s | req=   93 |   5.6 req/s] 503 server error -> retry in 1s
+[   23.2s | req=  127 |   5.5 req/s] 503 server error -> retry in 1s
+[   29.6s | req=  160 |   5.4 req/s] 503 server error -> retry in 1s
+[   35.2s | req=  188 |   5.3 req/s] 503 server error -> retry in 1s
+[   41.6s | req=  221 |   5.3 req/s] 503 server error -> retry in 1s
+[   43.2s | req=  225 |   5.2 req/s] [block 1/4] byte 13/15 done -> pad= 3 guess=0xda partial=b'.ZC'
+[   48.2s | req=  255 |   5.3 req/s] 503 server error -> retry in 1s
+[   54.6s | req=  288 |   5.3 req/s] 503 server error -> retry in 1s
+[   56.5s | req=  294 |   5.2 req/s] [block 1/4] byte 12/15 done -> pad= 4 guess=0x42 partial=b'7.ZC'
+[   61.0s | req=  321 |   5.3 req/s] 503 server error -> retry in 1s
+[   67.6s | req=  355 |   5.3 req/s] 503 server error -> retry in 1s
+[   74.0s | req=  388 |   5.2 req/s] 503 server error -> retry in 1s
+[   80.4s | req=  421 |   5.2 req/s] 503 server error -> retry in 1s
+[   86.8s | req=  454 |   5.2 req/s] 503 server error -> retry in 1s
+[   88.6s | req=  457 |   5.2 req/s] [block 1/4] byte 11/15 done -> pad= 5 guess=0x9d partial=b'87.ZC'
+[   95.0s | req=  496 |   5.2 req/s] 503 server error -> retry in 1s
+[  101.5s | req=  530 |   5.2 req/s] 503 server error -> retry in 1s
+[  107.9s | req=  563 |   5.2 req/s] 503 server error -> retry in 1s
+[  111.0s | req=  575 |   5.2 req/s] [block 1/4] byte 10/15 done -> pad= 6 guess=0x72 partial=b'287.ZC'
+[  114.6s | req=  597 |   5.2 req/s] 503 server error -> retry in 1s
+[  120.0s | req=  624 |   5.2 req/s] [block 1/4] byte  9/15 done -> pad= 7 guess=0x2f partial=b'2287.ZC'
+[  121.2s | req=  631 |   5.2 req/s] 503 server error -> retry in 1s
+[  127.6s | req=  664 |   5.2 req/s] 503 server error -> retry in 1s
+[  134.1s | req=  698 |   5.2 req/s] 503 server error -> retry in 1s
+[  140.5s | req=  731 |   5.2 req/s] 503 server error -> retry in 1s
+[  147.8s | req=  768 |   5.2 req/s] 503 server error -> retry in 1s
+[  149.8s | req=  774 |   5.2 req/s] [block 1/4] byte  8/15 done -> pad= 8 guess=0x90 partial=b'.2287.ZC'
+[  154.4s | req=  802 |   5.2 req/s] 503 server error -> retry in 1s
+[  160.8s | req=  835 |   5.2 req/s] 503 server error -> retry in 1s
+[  167.2s | req=  868 |   5.2 req/s] 503 server error -> retry in 1s
+[  173.6s | req=  901 |   5.2 req/s] 503 server error -> retry in 1s
+[  180.2s | req=  935 |   5.2 req/s] 503 server error -> retry in 1s
+[  185.0s | req=  958 |   5.2 req/s] [block 1/4] byte  7/15 done -> pad= 9 guess=0xb2 partial=b'2.2287.ZC'
+[  186.8s | req=  969 |   5.2 req/s] 503 server error -> retry in 1s
+[  195.2s | req= 1012 |   5.2 req/s] 503 server error -> retry in 1s
+[  201.6s | req= 1045 |   5.2 req/s] 503 server error -> retry in 1s
+[  208.0s | req= 1078 |   5.2 req/s] 503 server error -> retry in 1s
+[  213.2s | req= 1104 |   5.2 req/s] [block 1/4] byte  6/15 done -> pad=10 guess=0x8d partial=b'72.2287.ZC'
+[  214.4s | req= 1111 |   5.2 req/s] 503 server error -> retry in 1s
+[  220.8s | req= 1144 |   5.2 req/s] 503 server error -> retry in 1s
+[  227.2s | req= 1177 |   5.2 req/s] 503 server error -> retry in 1s
+[  233.6s | req= 1210 |   5.2 req/s] 503 server error -> retry in 1s
+[  239.9s | req= 1243 |   5.2 req/s] 503 server error -> retry in 1s
+[  246.2s | req= 1275 |   5.2 req/s] 503 server error -> retry in 1s
+[  252.6s | req= 1308 |   5.2 req/s] 503 server error -> retry in 1s
+[  255.5s | req= 1320 |   5.2 req/s] [block 1/4] byte  5/15 done -> pad=11 guess=0xd0 partial=b'{72.2287.ZC'
+[  259.0s | req= 1341 |   5.2 req/s] 503 server error -> retry in 1s
+[  263.2s | req= 1361 |   5.2 req/s] [block 1/4] byte  4/15 done -> pad=12 guess=0x27 partial=b'F{72.2287.ZC'
+[  265.4s | req= 1374 |   5.2 req/s] 503 server error -> retry in 1s
+[  271.7s | req= 1407 |   5.2 req/s] 503 server error -> retry in 1s
+[  278.7s | req= 1432 |   5.1 req/s] [block 1/4] byte  3/15 done -> pad=13 guess=0x44 partial=b'TF{72.2287.ZC'
+[  292.8s | req= 1513 |   5.2 req/s] 503 server error -> retry in 1s
+[  298.7s | req= 1543 |   5.2 req/s] [block 1/4] byte  2/15 done -> pad=14 guess=0x6d partial=b'CTF{72.2287.ZC'
+[  299.2s | req= 1546 |   5.2 req/s] 503 server error -> retry in 1s
+[  305.6s | req= 1579 |   5.2 req/s] 503 server error -> retry in 1s
+[  312.0s | req= 1612 |   5.2 req/s] 503 server error -> retry in 1s
+[  323.6s | req= 1671 |   5.2 req/s] 503 server error -> retry in 1s
+[  331.0s | req= 1708 |   5.2 req/s] [block 1/4] byte  1/15 done -> pad=15 guess=0xa0 partial=b'OCTF{72.2287.ZC'
+[  332.2s | req= 1715 |   5.2 req/s] 503 server error -> retry in 1s
+[  350.2s | req= 1802 |   5.1 req/s] [block 1/4] byte  0/15 done -> pad=16 guess=0x5c partial=b'POCTF{72.2287.ZC'
+[  350.2s | req= 1802 |   5.1 req/s] [block 1/4] done -> b'POCTF{72.2287.ZC'
+[  350.2s | req= 1802 |   5.1 req/s] [block 2/4] start
+[  373.6s | req= 1923 |   5.1 req/s] 503 server error -> retry in 1s
+[  388.5s | req= 1993 |   5.1 req/s] [block 2/4] byte 15/15 done -> pad= 1 guess=0xbc partial=b'K'
+[  392.0s | req= 2012 |   5.1 req/s] [block 2/4] byte 14/15 done -> pad= 2 guess=0x12 partial=b'.K'
+[  407.0s | req= 2091 |   5.1 req/s] 503 server error -> retry in 1s
+[  413.8s | req= 2126 |   5.1 req/s] 503 server error -> retry in 1s
+[  420.4s | req= 2160 |   5.1 req/s] 503 server error -> retry in 1s
+[  427.2s | req= 2195 |   5.1 req/s] 503 server error -> retry in 1s
+[  434.0s | req= 2230 |   5.1 req/s] 503 server error -> retry in 1s
+[  440.6s | req= 2264 |   5.1 req/s] 503 server error -> retry in 1s
+[  442.9s | req= 2272 |   5.1 req/s] [block 2/4] byte 13/15 done -> pad= 3 guess=0xfd partial=b'E.K'
+[  447.4s | req= 2299 |   5.1 req/s] 503 server error -> retry in 1s
+[  454.4s | req= 2335 |   5.1 req/s] 503 server error -> retry in 1s
+[  461.0s | req= 2369 |   5.1 req/s] 503 server error -> retry in 1s
+[  463.8s | req= 2380 |   5.1 req/s] [block 2/4] byte 12/15 done -> pad= 4 guess=0x68 partial=b'6E.K'
+[  467.8s | req= 2404 |   5.1 req/s] 503 server error -> retry in 1s
+[  474.4s | req= 2438 |   5.1 req/s] 503 server error -> retry in 1s
+[  479.2s | req= 2461 |   5.1 req/s] 503 server error -> retry in 1s
+[  485.8s | req= 2495 |   5.1 req/s] 503 server error -> retry in 1s
+[  490.1s | req= 2515 |   5.1 req/s] [block 2/4] byte 11/15 done -> pad= 5 guess=0x82 partial=b'X6E.K'
+[  492.4s | req= 2529 |   5.1 req/s] 503 server error -> retry in 1s
+[  495.4s | req= 2541 |   5.1 req/s] 503 server error -> retry in 1s
+[  500.2s | req= 2564 |   5.1 req/s] 503 server error -> retry in 1s
+[  506.8s | req= 2598 |   5.1 req/s] 503 server error -> retry in 1s
+[  513.2s | req= 2631 |   5.1 req/s] 503 server error -> retry in 1s
+[  519.8s | req= 2665 |   5.1 req/s] 503 server error -> retry in 1s
+[  526.4s | req= 2699 |   5.1 req/s] 503 server error -> retry in 1s
+[  528.4s | req= 2705 |   5.1 req/s] [block 2/4] byte 10/15 done -> pad= 6 guess=0xb6 partial=b'JX6E.K'
+[  533.0s | req= 2733 |   5.1 req/s] 503 server error -> retry in 1s
+[  539.6s | req= 2767 |   5.1 req/s] 503 server error -> retry in 1s
+[  544.4s | req= 2790 |   5.1 req/s] 503 server error -> retry in 1s
+[  548.2s | req= 2807 |   5.1 req/s] 503 server error -> retry in 1s
+[  554.1s | req= 2837 |   5.1 req/s] 503 server error -> retry in 1s
+[  556.6s | req= 2846 |   5.1 req/s] 503 server error -> retry in 1s
+[  562.4s | req= 2875 |   5.1 req/s] 503 server error -> retry in 1s
+[  564.4s | req= 2881 |   5.1 req/s] [block 2/4] byte  9/15 done -> pad= 7 guess=0xa8 partial=b'XJX6E.K'
+[  568.2s | req= 2904 |   5.1 req/s] 503 server error -> retry in 1s
+[  575.0s | req= 2939 |   5.1 req/s] 503 server error -> retry in 1s
+[  581.6s | req= 2973 |   5.1 req/s] 503 server error -> retry in 1s
+[  590.0s | req= 3016 |   5.1 req/s] 503 server error -> retry in 1s
+[  596.2s | req= 3048 |   5.1 req/s] 503 server error -> retry in 1s
+[  602.6s | req= 3081 |   5.1 req/s] 503 server error -> retry in 1s
+[  609.0s | req= 3114 |   5.1 req/s] 503 server error -> retry in 1s
+[  613.2s | req= 3133 |   5.1 req/s] [block 2/4] byte  8/15 done -> pad= 8 guess=0xf4 partial=b'KXJX6E.K'
+[  615.6s | req= 3148 |   5.1 req/s] 503 server error -> retry in 1s
+[  622.0s | req= 3181 |   5.1 req/s] 503 server error -> retry in 1s
+[  627.1s | req= 3206 |   5.1 req/s] [block 2/4] byte  7/15 done -> pad= 9 guess=0x46 partial=b'XKXJX6E.K'
+[  628.2s | req= 3213 |   5.1 req/s] 503 server error -> retry in 1s
+[  634.8s | req= 3247 |   5.1 req/s] 503 server error -> retry in 1s
+[  641.2s | req= 3280 |   5.1 req/s] 503 server error -> retry in 1s
+[  647.6s | req= 3313 |   5.1 req/s] 503 server error -> retry in 1s
+[  654.0s | req= 3346 |   5.1 req/s] 503 server error -> retry in 1s
+[  660.4s | req= 3379 |   5.1 req/s] 503 server error -> retry in 1s
+[  662.1s | req= 3383 |   5.1 req/s] [block 2/4] byte  6/15 done -> pad=10 guess=0xaa partial=b'7XKXJX6E.K'
+[  666.8s | req= 3412 |   5.1 req/s] 503 server error -> retry in 1s
+[  671.6s | req= 3435 |   5.1 req/s] 503 server error -> retry in 1s
+[  678.0s | req= 3468 |   5.1 req/s] 503 server error -> retry in 1s
+[  683.3s | req= 3494 |   5.1 req/s] 503 server error -> retry in 1s
+[  688.2s | req= 3518 |   5.1 req/s] 503 server error -> retry in 1s
+[  694.6s | req= 3551 |   5.1 req/s] 503 server error -> retry in 1s
+[  701.0s | req= 3584 |   5.1 req/s] 503 server error -> retry in 1s
+[  705.9s | req= 3608 |   5.1 req/s] [block 2/4] byte  5/15 done -> pad=11 guess=0xd9 partial=b'27XKXJX6E.K'
+[  707.4s | req= 3617 |   5.1 req/s] 503 server error -> retry in 1s
+[  713.8s | req= 3650 |   5.1 req/s] 503 server error -> retry in 1s
+[  720.2s | req= 3683 |   5.1 req/s] 503 server error -> retry in 1s
+[  726.8s | req= 3717 |   5.1 req/s] 503 server error -> retry in 1s
+[  733.2s | req= 3750 |   5.1 req/s] 503 server error -> retry in 1s
+[  739.6s | req= 3783 |   5.1 req/s] 503 server error -> retry in 1s
+[  746.0s | req= 3816 |   5.1 req/s] 503 server error -> retry in 1s
+[  748.0s | req= 3822 |   5.1 req/s] [block 2/4] byte  4/15 done -> pad=12 guess=0xce partial=b'H27XKXJX6E.K'
+[  752.6s | req= 3850 |   5.1 req/s] 503 server error -> retry in 1s
+[  758.8s | req= 3882 |   5.1 req/s] 503 server error -> retry in 1s
+[  765.2s | req= 3915 |   5.1 req/s] 503 server error -> retry in 1s
+[  771.6s | req= 3948 |   5.1 req/s] 503 server error -> retry in 1s
+[  778.2s | req= 3982 |   5.1 req/s] 503 server error -> retry in 1s
+[  784.6s | req= 4013 |   5.1 req/s] [block 2/4] byte  3/15 done -> pad=13 guess=0xb9 partial=b'MH27XKXJX6E.K'
+[  786.8s | req= 4026 |   5.1 req/s] 503 server error -> retry in 1s
+[  793.8s | req= 4062 |   5.1 req/s] 503 server error -> retry in 1s
+[  800.8s | req= 4098 |   5.1 req/s] 503 server error -> retry in 1s
+[  807.8s | req= 4134 |   5.1 req/s] 503 server error -> retry in 1s
+[  809.0s | req= 4135 |   5.1 req/s] [block 2/4] byte  2/15 done -> pad=14 guess=0x75 partial=b'WMH27XKXJX6E.K'
+[  814.6s | req= 4169 |   5.1 req/s] 503 server error -> retry in 1s
+[  821.4s | req= 4204 |   5.1 req/s] 503 server error -> retry in 1s
+[  828.2s | req= 4239 |   5.1 req/s] 503 server error -> retry in 1s
+[  833.0s | req= 4262 |   5.1 req/s] [block 2/4] byte  1/15 done -> pad=15 guess=0x7b partial=b'2WMH27XKXJX6E.K'
+[  835.0s | req= 4274 |   5.1 req/s] 503 server error -> retry in 1s
+[  841.5s | req= 4307 |   5.1 req/s] [block 2/4] byte  0/15 done -> pad=16 guess=0x2b partial=b'A2WMH27XKXJX6E.K'
+[  841.5s | req= 4307 |   5.1 req/s] [block 2/4] done -> b'A2WMH27XKXJX6E.K'
+[  841.5s | req= 4307 |   5.1 req/s] [block 3/4] start
+[  841.8s | req= 4309 |   5.1 req/s] 503 server error -> retry in 1s
+[  848.6s | req= 4344 |   5.1 req/s] 503 server error -> retry in 1s
+[  855.4s | req= 4379 |   5.1 req/s] 503 server error -> retry in 1s
+[  862.4s | req= 4415 |   5.1 req/s] 503 server error -> retry in 1s
+[  869.2s | req= 4450 |   5.1 req/s] 503 server error -> retry in 1s
+[  876.0s | req= 4485 |   5.1 req/s] 503 server error -> retry in 1s
+[  883.0s | req= 4521 |   5.1 req/s] 503 server error -> retry in 1s
+[  885.2s | req= 4528 |   5.1 req/s] [block 3/4] byte 15/15 done -> pad= 1 guess=0xd4 partial=b'J'
+[  889.8s | req= 4556 |   5.1 req/s] 503 server error -> retry in 1s
+[  896.4s | req= 4590 |   5.1 req/s] [block 3/4] byte 14/15 done -> pad= 2 guess=0x3c partial=b'DJ'
+[  896.6s | req= 4591 |   5.1 req/s] 503 server error -> retry in 1s
+[  903.4s | req= 4626 |   5.1 req/s] 503 server error -> retry in 1s
+[  910.4s | req= 4662 |   5.1 req/s] 503 server error -> retry in 1s
+[  917.4s | req= 4698 |   5.1 req/s] 503 server error -> retry in 1s
+[  922.9s | req= 4725 |   5.1 req/s] [block 3/4] byte 13/15 done -> pad= 3 guess=0x82 partial=b'SDJ'
+[  924.2s | req= 4733 |   5.1 req/s] 503 server error -> retry in 1s
+[  931.4s | req= 4770 |   5.1 req/s] 503 server error -> retry in 1s
+[  938.2s | req= 4805 |   5.1 req/s] 503 server error -> retry in 1s
+[  945.0s | req= 4840 |   5.1 req/s] 503 server error -> retry in 1s
+[  952.0s | req= 4876 |   5.1 req/s] 503 server error -> retry in 1s
+[  955.2s | req= 4889 |   5.1 req/s] [block 3/4] byte 12/15 done -> pad= 4 guess=0x9e partial=b'WSDJ'
+[  959.0s | req= 4912 |   5.1 req/s] 503 server error -> retry in 1s
+[  965.8s | req= 4947 |   5.1 req/s] 503 server error -> retry in 1s
+[  973.0s | req= 4984 |   5.1 req/s] 503 server error -> retry in 1s
+[  982.0s | req= 5030 |   5.1 req/s] 503 server error -> retry in 1s
+[  988.8s | req= 5065 |   5.1 req/s] 503 server error -> retry in 1s
+[  995.4s | req= 5099 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1002.2s | req= 5134 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1003.5s | req= 5136 |   5.1 req/s] [block 3/4] byte 11/15 done -> pad= 5 guess=0xef partial=b'DWSDJ'
+[ 1007.5s | req= 5160 |   5.1 req/s] [block 3/4] byte 10/15 done -> pad= 6 guess=0x17 partial=b'7DWSDJ'
+[ 1009.0s | req= 5169 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1015.6s | req= 5203 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1022.1s | req= 5236 |   5.1 req/s] [block 3/4] byte  9/15 done -> pad= 7 guess=0x49 partial=b'A7DWSDJ'
+[ 1022.6s | req= 5239 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1029.4s | req= 5274 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1036.2s | req= 5309 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1042.8s | req= 5343 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1049.6s | req= 5378 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1056.2s | req= 5412 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1059.4s | req= 5425 |   5.1 req/s] [block 3/4] byte  8/15 done -> pad= 8 guess=0xb6 partial=b'3A7DWSDJ'
+[ 1063.0s | req= 5447 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1065.0s | req= 5453 |   5.1 req/s] [block 3/4] byte  7/15 done -> pad= 9 guess=0x1a partial=b'33A7DWSDJ'
+[ 1069.8s | req= 5482 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1076.6s | req= 5517 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1079.1s | req= 5526 |   5.1 req/s] [block 3/4] byte  6/15 done -> pad=10 guess=0x46 partial=b'G33A7DWSDJ'
+[ 1083.2s | req= 5551 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1087.7s | req= 5572 |   5.1 req/s] [block 3/4] byte  5/15 done -> pad=11 guess=0x2c partial=b'3G33A7DWSDJ'
+[ 1090.0s | req= 5586 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1096.8s | req= 5621 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1103.6s | req= 5656 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1110.4s | req= 5691 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1115.5s | req= 5716 |   5.1 req/s] [block 3/4] byte  4/15 done -> pad=12 guess=0x8b partial=b'P3G33A7DWSDJ'
+[ 1117.2s | req= 5726 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1124.0s | req= 5761 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1130.6s | req= 5795 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1137.2s | req= 5829 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1140.7s | req= 5844 |   5.1 req/s] [block 3/4] byte  3/15 done -> pad=13 guess=0x7b partial=b'WP3G33A7DWSDJ'
+[ 1144.0s | req= 5864 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1150.8s | req= 5899 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1157.6s | req= 5934 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1164.4s | req= 5969 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1171.9s | req= 6006 |   5.1 req/s] [block 3/4] byte  2/15 done -> pad=14 guess=0x9d partial=b'4WP3G33A7DWSDJ'
+[ 1173.0s | req= 6013 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1177.3s | req= 6033 |   5.1 req/s] [block 3/4] byte  1/15 done -> pad=15 guess=0x19 partial=b'P4WP3G33A7DWSDJ'
+[ 1178.6s | req= 6041 |   5.1 req/s] [block 3/4] byte  0/15 done -> pad=16 guess=0x07 partial=b'GP4WP3G33A7DWSDJ'
+[ 1178.6s | req= 6041 |   5.1 req/s] [block 3/4] done -> b'GP4WP3G33A7DWSDJ'
+[ 1178.6s | req= 6041 |   5.1 req/s] [block 4/4] start
+[ 1179.6s | req= 6047 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1186.2s | req= 6081 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1192.8s | req= 6115 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1199.4s | req= 6149 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1206.0s | req= 6183 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1212.4s | req= 6216 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1215.0s | req= 6226 |   5.1 req/s] [block 4/4] byte 15/15 done -> pad= 1 guess=0xb1 partial=b'\x06'
+[ 1218.8s | req= 6249 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1225.2s | req= 6282 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1262.4s | req= 6450 |   5.1 req/s] [block 4/4] byte 14/15 done -> pad= 2 guess=0xdd partial=b'\x06\x06'
+[ 1270.3s | req= 6498 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1275.0s | req= 6520 |   5.1 req/s] [block 4/4] byte 13/15 done -> pad= 3 guess=0x44 partial=b'\x06\x06\x06'
+[ 1276.9s | req= 6532 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1283.3s | req= 6565 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1289.9s | req= 6599 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1296.3s | req= 6632 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1302.7s | req= 6665 |   5.1 req/s] 503 server error -> retry in 1s
+[ 1307.8s | req= 6690 |   5.1 req/s] [block 4/4] byte 12/15 done -> pad= 4 guess=0xa4 partial=b'\x06\x06\x06\x06'
+[ 1309.1s | req= 6698 |   5.1 req/s] 503 server error -> retry in 1s
+^CTraceback (most recent call last):
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 211, in <module>
+    raw_plaintext = decrypt_ciphertext(ciphertext, is_valid_padding)
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 184, in decrypt_ciphertext
+    block_pt = decrypt_block(
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 112, in decrypt_block
+    if is_valid_padding(bytes(crafted_prev), c_target):
+  File "/Users/mionorn124/Downloads/padding_oracle-3.py", line 69, in is_valid_padding
+    time.sleep(backoff)
+KeyboardInterrupt
+
+╭─ /Users/mionorn124/Downloads(pwn)
+╰─ (*'-') < python3  padding_oracle-3.py
+[    0.0s | req=    0 |   0.0 req/s] ciphertext length: 80 bytes (5 blocks incl. IV)
+[    0.0s | req=    0 |   0.0 req/s] resume: 3/4 blocks は保存済み。block 4 から再開します
+[    0.0s | req=    0 |   0.0 req/s] [block 4/4] resume mid-block (pad=5 から再開, 4/16 バイト済み)
+[    0.0s | req=    0 |   0.0 req/s] [block 4/4] start
+[   25.7s | req=  156 |   6.1 req/s] 503 server error -> retry in 1s
+[   31.9s | req=  188 |   5.9 req/s] 503 server error -> retry in 1s
+[   38.3s | req=  221 |   5.8 req/s] 503 server error -> retry in 1s
+[   42.0s | req=  238 |   5.7 req/s] [block 4/4] byte 11/15 done -> pad= 5 guess=0xea partial=b'\x06\x06\x06\x06\x06'
+[   44.5s | req=  253 |   5.7 req/s] 503 server error -> retry in 1s
+[   50.9s | req=  286 |   5.6 req/s] 503 server error -> retry in 1s
+[   57.1s | req=  318 |   5.6 req/s] 503 server error -> retry in 1s
+[   63.5s | req=  351 |   5.5 req/s] 503 server error -> retry in 1s
+[   69.9s | req=  384 |   5.5 req/s] 503 server error -> retry in 1s
+[   73.3s | req=  399 |   5.4 req/s] [block 4/4] byte 10/15 done -> pad= 6 guess=0x9b partial=b'\x06\x06\x06\x06\x06\x06'
+[   76.1s | req=  416 |   5.5 req/s] 503 server error -> retry in 1s
+[   82.5s | req=  449 |   5.4 req/s] 503 server error -> retry in 1s
+[   84.9s | req=  458 |   5.4 req/s] [block 4/4] byte  9/15 done -> pad= 7 guess=0x38 partial=b'}\x06\x06\x06\x06\x06\x06'
+[   88.7s | req=  481 |   5.4 req/s] 503 server error -> retry in 1s
+[   94.9s | req=  513 |   5.4 req/s] 503 server error -> retry in 1s
+[  100.9s | req=  544 |   5.4 req/s] 503 server error -> retry in 1s
+[  107.1s | req=  576 |   5.4 req/s] 503 server error -> retry in 1s
+[  113.5s | req=  609 |   5.4 req/s] 503 server error -> retry in 1s
+[  115.1s | req=  613 |   5.3 req/s] [block 4/4] byte  8/15 done -> pad= 8 guess=0x95 partial=b'A}\x06\x06\x06\x06\x06\x06'
+[  119.7s | req=  641 |   5.4 req/s] 503 server error -> retry in 1s
+[  125.9s | req=  673 |   5.3 req/s] 503 server error -> retry in 1s
+[  132.1s | req=  705 |   5.3 req/s] 503 server error -> retry in 1s
+[  138.1s | req=  736 |   5.3 req/s] 503 server error -> retry in 1s
+[  144.1s | req=  767 |   5.3 req/s] 503 server error -> retry in 1s
+[  150.3s | req=  799 |   5.3 req/s] 503 server error -> retry in 1s
+[  156.7s | req=  832 |   5.3 req/s] 503 server error -> retry in 1s
+[  158.3s | req=  836 |   5.3 req/s] [block 4/4] byte  7/15 done -> pad= 9 guess=0xd7 partial=b'NA}\x06\x06\x06\x06\x06\x06'
+[  162.9s | req=  864 |   5.3 req/s] 503 server error -> retry in 1s
+[  169.1s | req=  896 |   5.3 req/s] 503 server error -> retry in 1s
+[  175.5s | req=  929 |   5.3 req/s] 503 server error -> retry in 1s
+[  181.7s | req=  961 |   5.3 req/s] 503 server error -> retry in 1s
+[  184.7s | req=  973 |   5.3 req/s] [block 4/4] byte  6/15 done -> pad=10 guess=0x84 partial=b'DNA}\x06\x06\x06\x06\x06\x06'
+[  188.3s | req=  995 |   5.3 req/s] 503 server error -> retry in 1s
+[  197.1s | req= 1040 |   5.3 req/s] 503 server error -> retry in 1s
+[  203.9s | req= 1075 |   5.3 req/s] 503 server error -> retry in 1s
+[  210.9s | req= 1111 |   5.3 req/s] 503 server error -> retry in 1s
+[  217.9s | req= 1147 |   5.3 req/s] 503 server error -> retry in 1s
+[  224.9s | req= 1183 |   5.3 req/s] 503 server error -> retry in 1s
+[  230.2s | req= 1209 |   5.3 req/s] [block 4/4] byte  5/15 done -> pad=11 guess=0xe5 partial=b'LDNA}\x06\x06\x06\x06\x06\x06'
+[  231.9s | req= 1219 |   5.3 req/s] 503 server error -> retry in 1s
+[  238.9s | req= 1255 |   5.3 req/s] 503 server error -> retry in 1s
+[  244.9s | req= 1285 |   5.2 req/s] 503 server error -> retry in 1s
+[  251.9s | req= 1321 |   5.2 req/s] 503 server error -> retry in 1s
+[  256.0s | req= 1340 |   5.2 req/s] [block 4/4] byte  4/15 done -> pad=12 guess=0x7e partial=b'NLDNA}\x06\x06\x06\x06\x06\x06'
+[  258.7s | req= 1356 |   5.2 req/s] 503 server error -> retry in 1s
+[  260.5s | req= 1361 |   5.2 req/s] [block 4/4] byte  3/15 done -> pad=13 guess=0x13 partial=b'TNLDNA}\x06\x06\x06\x06\x06\x06'
+[  262.0s | req= 1370 |   5.2 req/s] [block 4/4] byte  2/15 done -> pad=14 guess=0x08 partial=b'5TNLDNA}\x06\x06\x06\x06\x06\x06'
+[  265.7s | req= 1392 |   5.2 req/s] 503 server error -> retry in 1s
+[  272.9s | req= 1429 |   5.2 req/s] 503 server error -> retry in 1s
+[  279.9s | req= 1465 |   5.2 req/s] 503 server error -> retry in 1s
+[  286.9s | req= 1501 |   5.2 req/s] 503 server error -> retry in 1s
+[  293.7s | req= 1536 |   5.2 req/s] 503 server error -> retry in 1s
+[  300.7s | req= 1572 |   5.2 req/s] 503 server error -> retry in 1s
+[  305.8s | req= 1597 |   5.2 req/s] [block 4/4] byte  1/15 done -> pad=15 guess=0xdc partial=b'45TNLDNA}\x06\x06\x06\x06\x06\x06'
+[  307.5s | req= 1607 |   5.2 req/s] 503 server error -> retry in 1s
+[  313.9s | req= 1640 |   5.2 req/s] 503 server error -> retry in 1s
+[  320.9s | req= 1676 |   5.2 req/s] 503 server error -> retry in 1s
+[  327.9s | req= 1712 |   5.2 req/s] 503 server error -> retry in 1s
+[  334.9s | req= 1748 |   5.2 req/s] 503 server error -> retry in 1s
+[  342.1s | req= 1785 |   5.2 req/s] 503 server error -> retry in 1s
+[  348.9s | req= 1820 |   5.2 req/s] 503 server error -> retry in 1s
+[  355.2s | req= 1852 |   5.2 req/s] [block 4/4] byte  0/15 done -> pad=16 guess=0xf7 partial=b'745TNLDNA}\x06\x06\x06\x06\x06\x06'
+[  355.2s | req= 1852 |   5.2 req/s] [block 4/4] done -> b'745TNLDNA}\x06\x06\x06\x06\x06\x06'
+[  355.2s | req= 1852 |   5.2 req/s] raw plaintext (with padding): b'POCTF{72.2287.ZCA2WMH27XKXJX6E.KGP4WP3G33A7DWSDJ745TNLDNA}\x06\x06\x06\x06\x06\x06'
+[  355.2s | req= 1852 |   5.2 req/s] plaintext: b'POCTF{72.2287.ZCA2WMH27XKXJX6E.KGP4WP3G33A7DWSDJ745TNLDNA}'
+[+] decoded: POCTF{72.2287.ZCA2WMH27XKXJX6E.KGP4WP3G33A7DWSDJ745TNLDNA}

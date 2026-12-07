@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60" role="img">
+  <rect x="0" y="0" width="240" height="60" fill="#0b2545" rx="6"/>
+  <circle cx="30" cy="30" r="18" fill="#1e6091" />
+  <path d="M22 30 l6 6 l12 -14" stroke="#e8f1f2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="26" font-family="sans-serif" font-size="13" fill="#e8f1f2" font-weight="bold">サイバーセキュリティ要員</text>
+  <text x="58" y="44" font-family="sans-serif" font-size="12" fill="#a9c5d9">特設採用サイト(架空)</text>
+</svg>
