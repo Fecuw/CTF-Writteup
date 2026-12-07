@@ -3,6 +3,10 @@
     "start": "2025-04-11T19:00:00+00:00",
     "title": "Texas Security Awareness Week 2025"
   },
+  "3020": {
+    "start": "2026-09-27T14:00:00+00:00",
+    "title": "Pointer Overflow CTF - 2026"
+  },
   "3049": {
     "start": "2026-11-20T23:00:00+00:00",
     "title": "WolvCTF 2026"
