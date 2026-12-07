@@ -1,7 +1,7 @@
 import requests
 
 URL = "https://pointeroverflowctf.com/challenges/consulting-room/oracle"
-TOKEN = "NCMtKEMaC6u6RpHSGBMXqkc3JPVe21kg"
+TOKEN = "<YOUR_API_TOKEN>"
 
 session = requests.Session()
 session.headers.update({

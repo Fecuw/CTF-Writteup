@@ -5,7 +5,7 @@ import os
 import json
 
 BASE_URL = "https://pointeroverflowctf.com"
-TOKEN = "NCMtKEMaC6u6RpHSGBMXqkc3JPVe21kg"
+TOKEN = "<YOUR_API_TOKEN>"
 
 URL = f"{BASE_URL}/challenges/consulting-room/oracle"
 BLOCK_SIZE = 16
