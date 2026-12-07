@@ -5,12 +5,13 @@
 
 ## Events
 
-11 events · Events without CTFtime first; remaining events sorted by start time (newest first).
+12 events · Events without CTFtime first; remaining events sorted by start time (newest first).
 
 | Event | Start (UTC) | Writeup |
 | --- | --- | --- |
 | [FFRI×NFLabs.CybersecurityChallenge2026](./2026/FFRI%C3%97NFLabs.CybersecurityChallenge2026/) | — | [View](./2026/FFRI%C3%97NFLabs.CybersecurityChallenge2026/) |
 | [katagaitaiCTF2026](./2026/katagaitaiCTF2026/) | — | [View](./2026/katagaitaiCTF2026/) |
+| [POCTF 2026](./2026/POCTF%202026/) | — | [View](./2026/POCTF%202026/) |
 | [TSG LIVE! CTF](./2026/TSG%20LIVE%21%20CTF/) | — | [View](./2026/TSG%20LIVE%21%20CTF/) |
 | [防衛省サイバーコンテストU-25](./2026/%E9%98%B2%E8%A1%9B%E7%9C%81%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88U-25/) | — | [View](./2026/%E9%98%B2%E8%A1%9B%E7%9C%81%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88U-25/) |
 | [WolvCTF2026](https://ctftime.org/event/3049/) | 2026-11-20 23:00 UTC | [View](./2026/WolvCTF2026/) |
