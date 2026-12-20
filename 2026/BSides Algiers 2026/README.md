@@ -8,6 +8,8 @@ Blockchain一問解いただけ
 
 ## Challenges
 
-No challenges listed yet.
+### Blockchain
+
+- [THE BSIDES SECRET](./Blockchain/THE%20BSIDES%20SECRET/)
 
 <!-- CHALLENGE-INDEX:END -->
